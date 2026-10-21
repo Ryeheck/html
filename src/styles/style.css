@@ -1,0 +1,29 @@
+h1 {
+    color: lightcoral;
+}
+ul {
+    padding: 0;
+    background-color: lightgray;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.item-text strong {
+    display: block;
+    
+}
+.item-text p {
+    margin: 0 0 0 12px;
+
+}
+
+body {
+    font-family: sans-serif;
+    color: black;
+    background-color: white;
+    margin: 24px;
+}
