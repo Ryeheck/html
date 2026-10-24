@@ -1,17 +1,7 @@
 h1 {
     color: lightcoral;
 }
-ul {
-    padding: 0;
-    background-color: lightgray;
-}
-li {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 20px;
-}
+
 .item-text strong {
     display: block;
     
@@ -20,7 +10,38 @@ li {
     margin: 0 0 0 12px;
 
 }
+.item-text img {
+    max-width: 100%;
+    height: auto;
+}
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+nav a {
+    display: block;
+    padding: 8px 12px;
+    color: black;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    text-decoration: none;
+    
+    &:hover,
+    &:focus-visible {
+        text-decoration: underline;
+    }
+}
+
+fieldset {
+    color: black;
+    border-color: black;
+}
+fieldset p {
+    margin: 0 0 0 8px;
+}
 body {
     font-family: sans-serif;
     color: black;
