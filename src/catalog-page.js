@@ -2,7 +2,6 @@ function filterByText(items, query)
 {
     const norm = query.trim().toLowerCase();
     if (norm === "")  return items;
-
     return items.filter(item => item.name.toLowerCase().includes(norm));
 }
 
@@ -39,7 +38,7 @@ function renderCatalog(items)
 
 const item1 = {
     id: 1,
-    name: "Поэтический круг",
+    name: "Поэтический вечер",
     place: "Зал 3",
     specs: "Чтение и разбор",
     image: "../images/MainScreen.png"
@@ -53,9 +52,9 @@ const item2 = {
 };
 const item3 = {
     id: 3,
-    name: "daefea",
-    place: "deafef",
-    specs: "fefg",
+    name: "Кино и что то еще",
+    place: "Зал 2",
+    specs: "Кино",
     image: "../images/item3.png"
 };
 
@@ -63,6 +62,7 @@ const catalog = [item1, item2, item3];
 
 const catalogList = document.querySelector("#catalog-list");
 const status = document.querySelector("#status");
+
 const searchInput = document.querySelector("#search");
 searchInput.addEventListener("input", function () {
     const found = filterByText(catalog, searchInput.value);
