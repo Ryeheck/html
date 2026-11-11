@@ -47,28 +47,15 @@ function something(arr, selectedName, quantity, unit, extra)
         }
         count++;
     }
-    
 }
 
-const item1 = {
-    id: 1,
-    name: "Поэтический круг",
-    place: "Зал 3",
-    specs: "Чтение и разбор"
-};
-const item2 = {
-    id: 2,
-    name: "Aкустический вечер",
-    place: "Зал 1",
-    specs: "Сцена и звук"
-};
-const item3 = {
-    id: 3,
-    name: "daefea",
-    place: "deafef",
-    specs: "fefg"
-};
-
-const arr = [item1, item2, item3];
-
-something(arr, "Поэтический круг", "4", 270, 80);
+function renderNames()
+{
+    nameList.replaceChildren();
+    for (const item of catalog)
+    {
+        const line = document.createElement("li");
+        line.textContent = item.name;
+        nameList.append(line);
+    }
+}

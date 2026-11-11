@@ -1,10 +1,5 @@
 function getResult(quantity, unit, extra)
 {
-    if (quantity.trim() == "") {
-        console.log("Ошибка: укажите количество");
-        return NaN;
-    }
-
     const quant = Number(quantity);
     
     if (!Number.isFinite(quant)) {
@@ -23,11 +18,3 @@ function getResult(quantity, unit, extra)
     let total = quant * unit + extra;
     return total;
 }
-
-itemName = "Поэт круг"
-quantityTxt = "4";
-unitVal = 270;
-extraVal = 80;
-
-let total = getResult("fwewgre", 270, 80);
-console.log(total);

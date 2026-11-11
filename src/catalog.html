@@ -18,33 +18,16 @@
     <p>Выберите одну из позиций</p>
   </header>
   <main class="page">
-      <h1 id="catalogList">Позиции:</h1>
-      <ul>
-        <li>
-          <article class="item-text">
-            <strong> <a href="something/item.html">Поэтический круг</a> </strong>
-            <p class="p-red">Встреча | Зал 3</p>
-            <p class="p-yellow">Чтение и разбор</p>
-            <img src="../images/MainScreen.png" alt="Поэтический круг" width="150">
-          </article>
-        </li>
-        <li>
-          <article class="item-text">
-            <strong> <a href="something/item.html">Акустический вечер</a> </strong>
-            <p class="p-red">Концерт | Зал 1</p>
-            <p class="p-yellow">Сцена и звук</p>
-            <img src="../images/item2.png" alt="Акустический вечер" width="150">
-          </article>
-        </li>
-        <li>
-          <article class="item-text">
-            <strong> <a href="something/item.html">Кино и обсуждение</a> </strong>
-            <p class="p-red">Кинопоказ | Зал 2</p>
-            <p class="p-yellow">Просмотр и домой</p>
-            <img src="../images/item3.png" alt="Кино и обсуждение" width="150">
-          </article>
-        </li>
-      </ul>
+    <p>
+      <label for="search">Введите название</label>
+      <input id="search" type="search"
+             placeholder="Введите название...">
+    </p>
+    <p>
+      <div id="catalog-list" class="products"></div>
+      <p id="status"></p>
+    </p>
   </main>
+  <script src="catalog-page.js" defer></script>
 </body>
 </html>

@@ -81,6 +81,11 @@ nav a {
     accent-color: rgb(233, 85, 85);
 }
 
+.error {
+    color: red;
+    font-size: 0.9em;
+}
+
 main.page {
     width: 92%;
     max-width: 56rem;
