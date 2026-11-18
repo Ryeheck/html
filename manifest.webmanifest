@@ -7,21 +7,10 @@
     "display": "standalone",
     "icons": [
         {
-            "src": "images/item2.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "images/item3.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
             "src": "images/MainScreen.png",
             "sizes": "192x192",
             "type": "image/png"
         }
-
     ]
 
 }
