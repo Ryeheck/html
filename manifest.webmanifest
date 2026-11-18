@@ -1,24 +1,24 @@
 {
-    "id": "src/",
+    "id": "./",
     "name": "AppInvertor",
     "lang": "ru",
-    "start_url": "./src/index.html",
-    "scope": "src/",
+    "start_url": "./index.html",
+    "scope": "./",
     "display": "standalone",
     "icons": [
         {
             "src": "images/item2.png",
-            "size": "192x192",
+            "sizes": "192x192",
             "type": "image/png"
         },
         {
             "src": "images/item3.png",
-            "size": "192x192",
+            "sizes": "192x192",
             "type": "image/png"
         },
         {
             "src": "images/MainScreen.png",
-            "size": "192x192",
+            "sizes": "192x192",
             "type": "image/png"
         }
 

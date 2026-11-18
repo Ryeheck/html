@@ -41,21 +41,21 @@ const item1 = {
     name: "Поэтический вечер",
     place: "Зал 3",
     specs: "Чтение и разбор",
-    image: "../images/MainScreen.png"
+    image: "images/MainScreen.png"
 };
 const item2 = {
     id: 2,
     name: "Aкустический вечер",
     place: "Зал 1",
     specs: "Сцена и звук",
-    image: "../images/item2.png"
+    image: "images/item2.png"
 };
 const item3 = {
     id: 3,
     name: "Кино и что то еще",
     place: "Зал 2",
     specs: "Кино",
-    image: "../images/item3.png"
+    image: "images/item3.png"
 };
 
 const catalog = [item1, item2, item3];
