@@ -38,24 +38,24 @@ function renderCatalog(items)
 
 const item1 = {
     id: 1,
-    name: "Поэтический вечер",
+    name: "Провода",
     place: "Зал 3",
-    specs: "Чтение и разбор",
-    image: "images/MainScreen.png"
+    specs: "Все виды проводов",
+    image: "images/provoda.png"
 };
 const item2 = {
     id: 2,
-    name: "Aкустический вечер",
+    name: "Микроконтроллер",
     place: "Зал 1",
-    specs: "Сцена и звук",
-    image: "images/item2.png"
+    specs: "SH-540FT",
+    image: "images/micro.png"
 };
 const item3 = {
     id: 3,
-    name: "Кино и что то еще",
+    name: "UART",
     place: "Зал 2",
-    specs: "Кино",
-    image: "images/item3.png"
+    specs: "FT232 USB Uart",
+    image: "images/uart.png"
 };
 
 const catalog = [item1, item2, item3];

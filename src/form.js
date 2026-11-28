@@ -28,10 +28,13 @@ function costCalc()
     return total;
 }
 
+console.log(location.href, document.querySelector("#count-items"));
+console.log([...document.querySelectorAll("textarea")].map(t => t.id));
+
 const prices = {
-    poetic:   270,
-    acoustic: 250,
-    cinema:   300
+    micro:   270,
+    provoda: 250,
+    uart:    300
 }
 
 const form = document.querySelector("form");
@@ -43,7 +46,7 @@ item.addEventListener("change", function (event) {
     cost.value = costCalc();
 });
 
-const count = document.querySelector("#count-people");
+const count = document.querySelector("#count-items");
 const countError = document.querySelector("#count-error");
 count.addEventListener("change", function (event) {
     event.preventDefault();
@@ -52,7 +55,7 @@ count.addEventListener("change", function (event) {
         countError.textContent = "Введите число";
         return;
     } else if (n < 1) {
-        countError.textContent = "Минимум 1 человек";
+        countError.textContent = "Минимум 1";
         return;
     } else if (!Number.isInteger(n)) {
         countError.textContent = "Введите целое число";
