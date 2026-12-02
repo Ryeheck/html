@@ -5,6 +5,7 @@ const CACHE_NAME = CACHE_PREFIX + VERSION;
 
 const FILES = [
   "../",
+  "./",
   "../index.html",
   "../catalog.html",
   "../form.html",
@@ -13,6 +14,7 @@ const FILES = [
   "./catalog.js",
   "./catalog-page.js",
   "./scripts.js",
+  "./sw.js",
   "../images/provoda.png",
   "../images/micro.png",
   "../images/uart.png",
