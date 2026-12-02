@@ -31,5 +31,12 @@
       <p>Учебный прототип · V30</p>
     </footer>
   </main>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch((error) => {
+      console.error("Doesn't register service worker:", error);
+    });
+  }
+</script>
 </body>
 </html>
